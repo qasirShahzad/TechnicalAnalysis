@@ -1,0 +1,5 @@
+META
+JPM
+NFLX
+AMD
+COST
