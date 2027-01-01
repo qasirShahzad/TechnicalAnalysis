@@ -1,0 +1,9 @@
+"Package","Version","Loaded"
+"quantmod","0.4.29",TRUE
+"TTR","0.24.4",TRUE
+"xts","0.14.3",TRUE
+"zoo","1.9.1",TRUE
+"ggplot2","4.0.5",TRUE
+"dplyr","1.2.1",TRUE
+"scales","1.4.0",TRUE
+"patchwork","1.3.2",TRUE
